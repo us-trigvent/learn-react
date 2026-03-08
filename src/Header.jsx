@@ -51,13 +51,9 @@ export default function ProductList() {
 
             <div className="max-w-7xl mx-auto">
 
-                {/* Title */}
-
                 <h1 className="text-4xl font-semibold text-center mb-10">
                     Product Store
                 </h1>
-
-                {/* Search + Filter */}
 
                 <div className="bg-white p-6 rounded-xl shadow-sm flex flex-wrap gap-4 justify-between mb-10">
 
@@ -89,8 +85,6 @@ export default function ProductList() {
 
                 </div>
 
-                {/* NO DATA UI */}
-
                 {filteredProducts.length === 0 ? (
 
                     <div className="text-center py-24">
@@ -108,8 +102,6 @@ export default function ProductList() {
                 ) : (
 
                     <>
-                        {/* Product Grid */}
-
                         <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
 
                             {currentProducts.map(product => (
@@ -120,8 +112,6 @@ export default function ProductList() {
                             ))}
 
                         </div>
-
-                        {/* Pagination */}
 
                         <div className="flex justify-center mt-12 gap-2 flex-wrap">
 
@@ -144,11 +134,8 @@ export default function ProductList() {
                         </div>
 
                     </>
-
                 )}
-
             </div>
-
         </div>
     );
 }
